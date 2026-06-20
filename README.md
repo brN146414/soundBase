@@ -1,5 +1,4 @@
 <<<<<<< HEAD
-# 🎧 SoundBase
 
 > Trabalho Final — Projeto Frontend com React
 > Disciplina: Linguagem de Programação para Internet
@@ -9,11 +8,8 @@
 
 | Nome | RA |
 |---|---|
-| Bruno Lo Monaco | 5168369 |
-| _(adicionar demais integrantes do grupo aqui)_ | |
-
-> ⚠️ O enunciado exige grupos de 2 a 4 integrantes. Adicione os nomes e RAs dos
-> demais membros do grupo na tabela acima antes da entrega.
+| Bruno Gaetano Lo Monaco | 5168369 |
+| Carlos Vinicius Luz Lima | 5166113|
 
 ## Descrição do projeto
 
@@ -145,5 +141,3 @@ O componente é usado tanto na página inicial (modo "spotlight", com um único
 fone) quanto na página de Comparador (modo comparação, com até dois fones
 sobrepostos).
 =======
-# soundBase
->>>>>>> cfbf7bf2a4deb72f2c852c102354966a29aa540d
