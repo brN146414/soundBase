@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎧 SoundBase
 
 > Trabalho Final — Projeto Frontend com React
@@ -143,3 +144,6 @@ Interações implementadas:
 O componente é usado tanto na página inicial (modo "spotlight", com um único
 fone) quanto na página de Comparador (modo comparação, com até dois fones
 sobrepostos).
+=======
+# soundBase
+>>>>>>> cfbf7bf2a4deb72f2c852c102354966a29aa540d
